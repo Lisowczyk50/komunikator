@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "dgSpecHash": "NX4+Z9ricdU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\rcwyl\\source\\repos\\komunikator\\komunikator\\komunikator.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\rcwyl\\.nuget\\packages\\simpletcp\\1.0.24\\simpletcp.1.0.24.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Pakiet „SimpleTCP 1.0.24” został przywrócony przy użyciu elementu „.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1” zamiast platformy docelowej projektu „net8.0-windows7.0”. Ten pakiet może nie być w pełni kompatybilny z Twoim projektem.",
+      "libraryId": "SimpleTCP",
+      "targetGraphs": [
+        "net8.0-windows7.0"
+      ]
+    }
+  ]
+}
